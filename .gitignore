@@ -1,0 +1,7 @@
+# Local build artifacts (existing tracked files remain unchanged)
+*.exe
+*.out
+*.o
+*.obj
+/build/
+/a.out
